@@ -1,6 +1,6 @@
 **Welcome to the CSCI-49XX-OpenSource wiki!**
 
-__This is a sample Wiki contribution.__
+_This is a sample Wiki contribution._
 
 Here is another contribution.
 
